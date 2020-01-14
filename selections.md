@@ -8,4 +8,22 @@ When you select a selection and press the enter/return key, Tamperer will return
 
 For example, if there are three selections and you press enter on the second, Tamperer will return `2`.
 
+# Example
+
+```
+config = {
+  selections = {
+    {
+      title = "Selection 1",
+      info = "Information 1",
+      bigInfo = "Information for selection 1.  Will return 1 when selected."
+    },
+    {
+      title = "Selection 2",
+      info = "Information 2",
+      bigInfo = "Information for selection 2.  Will return 2 when selected."
+    }
+  }
+}
+
 [Back to Menu Creation](MenuCreation)
