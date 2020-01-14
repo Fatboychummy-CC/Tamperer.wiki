@@ -2,6 +2,84 @@ Settings work in part with CC's `settings` api to store custom user information.
 
 The table `settings` is optional, but can take the following key:
 
-* `location`: specify the location on disk of this page's settings.  Each page can be different, or the same... That's up to you.  Defaults to `.settings.`
+* `location`: specify the location on disk of this page's settings.  Each page can be different, or the same... That's up to you.  Defaults to `.settings`.
 
-# coming back to this soon:tm:
+Each setting requires the following:
+* `setting`: The data name of the setting.
+* `title`: The display name of the setting.
+* `tp`: The type of the setting.
+  * Types must be written in strings, so `"number"` is a valid type, `number` is not.
+* `bigInfo`: The long string of information displayed when "hovering over" the setting.
+
+**semi-optional:**
+* `store`: If the type is `"password"`, you must specify the way the password is stored.  More info in Types Accepted.
+
+## Types Accepted
+* `"string"`
+  * Input any number of words, stored literally as what the user inputs.
+* `"number"`
+  * Input any number.  Accepts extra fields `min` and `max` to specify minimums or maximums.
+* `"color"`
+  * Input any color.
+  * Accepts colors or colours spellings.
+  * Accepts numbers (so long as they translate to a color).
+* `"password"`
+  * Like `"string"`, but won't display the password in the UI.
+  * Requires a confirmation before editing.
+  * Requires two equal entries to be set.
+  * The following storage types are available (fieldname `store`):
+    * `plain`: Store as plaintext.  Not secure if other people may have access to this computer.
+  * The following storage types are planned:
+    * `sha256`: A sha256 hash of the password.
+    * `salt`: Some sort of hash+salt function.
+    * `krist`: Store as a kristwallet hash.
+  * The following storage types will not be implemented:
+    * Any type of encryption.
+      * Encryption is not secure storage of passwords.
+      * Encryption is too easy to break.
+  * Displays the way the password is stored to the user, so the user knows how their passwords are being handled.
+
+# Example
+```
+settings = {
+  location = ".myShopSettings",
+  {
+    setting = "myShop.owner",
+    title = "Owner",
+    tp = "string",
+    bigInfo = "Who owns this shop?"
+  },
+  {
+    setting = "myShop.name",
+    title = "Name",
+    tp = "string",
+    bigInfo = "What is this shop's name?"
+  },
+  {
+    setting = "myShop.itemsPerPage",
+    title = "Items/Page",
+    tp = "number",
+    bigInfo = "How many items per page should be displayed?",
+    min = 1
+  },
+  {
+    setting = "myShop.kristAddressPassword",
+    title = "Priv key",
+    tp = "password",
+    store = "plain",
+    bigInfo = "What is your krist address' private wallet key?"
+  },
+  {
+    setting = "myShop.backgroundColor",
+    title = "BG color",
+    tp = "color",
+    bigInfo = "Change the main background color for the shop."
+  }
+}
+```
+
+# Notes
+* You can press the insert key to toggle input modes when typing an input.
+* `location` is not required, but recommended so the data isn't saved at root level.
+
+[Back to Menu Creation](MenuCreation)
