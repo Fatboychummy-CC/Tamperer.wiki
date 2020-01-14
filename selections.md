@@ -27,4 +27,10 @@ config = {
 }
 ```
 
+# notes:
+
+* Selections will not work properly on sub-pages, avoid using them there unless you manually handle sub-pages.
+
+* What the selection returns is what the selection's position in the table is.  A selection in position `2` will always return `2`.
+
 [Back to Menu Creation](MenuCreation)
