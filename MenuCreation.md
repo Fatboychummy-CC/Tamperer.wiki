@@ -18,4 +18,4 @@ And at least one of the following:
 
 ## Table Layout
 
-See [Examples](examples) for ideas on how the table should look.
+See [Examples](examples) for ideas on how the completed table with everything included should look.
