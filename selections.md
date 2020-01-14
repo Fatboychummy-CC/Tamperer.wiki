@@ -11,18 +11,16 @@ For example, if there are three selections and you press enter on the second, Ta
 # Example
 
 ```
-config = {
-  selections = {
-    {
-      title = "Selection 1",
-      info = "Information 1",
-      bigInfo = "Information for selection 1.  Will return 1 when selected."
-    },
-    {
-      title = "Selection 2",
-      info = "Information 2",
-      bigInfo = "Information for selection 2.  Will return 2 when selected."
-    }
+selections = {
+  {
+    title = "Selection 1",
+    info = "Information 1",
+    bigInfo = "Information for selection 1.  Will return 1 when selected."
+  },
+  {
+    title = "Selection 2",
+    info = "Information 2",
+    bigInfo = "Information for selection 2.  Will return 2 when selected."
   }
 }
 ```
