@@ -1,3 +1,3 @@
 [Return Home](Home)
 
-Tamperer was designed fully by Fatboychummy, same with this wiki here.  I make stupid things for free for people to use to make their lives easier.
+Tamperer was designed fully by Fatboychummy, same with this wiki here.  If you feel the wiki doesn't explain something properly, please leave an [issue](https://github.com/fatboychummy/Tamperer/issues/new?assignees=&labels=Wiki&template=wiki-mistakes.md&title=You+screwed+up+the+wiki%2C+idiot.) on the tracker.
