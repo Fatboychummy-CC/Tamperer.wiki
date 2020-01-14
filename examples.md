@@ -1,3 +1,285 @@
-# To be included soon:tm:
+# Example layout
+```
+{
+  name = "Test Base",
+  info = "This is a test page.",
+  bigInfo = "This is simply a test page for Simplify Shop",
+  colors = {
+    bg = {
+      main = "black",
+    },
+    fg = {
+      main = "white",
+      title = "yellow",
+      info = "lightGray",
+      listInfo = "gray",
+      listTitle = "white",
+      bigInfo = "lightGray",
+      selector = "yellow",
+      arrowDisabled = "gray",
+      arrowEnabled = "white",
+      input = "yellow",
+      error = "red",
+    }
+  },
+  selections = {
+    {
+      title = "Select 1",
+      info = "First selection",
+      bigInfo = "Select the first thing and return 1"
+    },
+    {
+      title = "Select 2",
+      info = "Second selection",
+      bigInfo = "Select the second thing and return 2"
+    },
+    {
+      title = "Select 3",
+      info = "Third selection",
+      bigInfo = "A really long big info here just to test the maximum length of things so y'know.  Oh, this will return 3."
+    },
+  },
+  settings = {
+    location = ".shopSettings",
+    {
+      setting = "shop.setting1",
+      title = "Shop Set 1",
+      tp = "string",
+      bigInfo = "Just a string setting for this thing."
+    },
+    {
+      setting = "shop.setting2",
+      title = "Shop Set 2",
+      tp = "number",
+      bigInfo = "Just a number setting for this thing."
+    },
+    {
+      setting = "shop.setting2.1",
+      title = "Shop Set 2.1",
+      tp = "number",
+      bigInfo = "Just a number with min setting for this thing.",
+      min = 3
+    },
+    {
+      setting = "shop.setting2.2",
+      title = "Shop Set 2.2",
+      tp = "number",
+      bigInfo = "Just a number with max setting for this thing.",
+      max = 17
+    },
+    {
+      setting = "shop.setting2.3",
+      title = "Shop Set 2.3",
+      tp = "number",
+      bigInfo = "Just a number with min and max setting for this thing.",
+      min = 14,
+      max = 24
+    },
+    {
+      setting = "shop.setting3",
+      title = "Shop Set 3",
+      tp = "color",
+      bigInfo = "Just a color setting for this thing."
+    },
+    {
+      setting = "shop.setting4",
+      title = "Shop Set 4",
+      tp = "boolean",
+      bigInfo = "Just a boolean setting for this thing."
+    },
+    {
+      setting = "shop.setting5",
+      title = "Shop Set 5",
+      tp = "table",
+      bigInfo = "Just a table (invalid) setting for this thing."
+    },
+  },
+  subPages = {
+    {
+      name = "Sublist 1",
+      info = "Subpage listing 1",
+      bigInfo = "The first listing for a subpage.",
+      settings = {
+        {
+          setting = "shop.sub1.setting1",
+          title = "Shop Set 1",
+          tp = "string",
+          bigInfo = "Just a string setting for this thing."
+        },
+        {
+          setting = "shop.sub1.setting2",
+          title = "Shop Set 2",
+          tp = "number",
+          bigInfo = "Just a number setting for this thing."
+        },
+        {
+          setting = "shop.sub1.setting3",
+          title = "Shop Set 3",
+          tp = "color",
+          bigInfo = "Just a color setting for this thing."
+        },
+        {
+          setting = "shop.sub1.setting4",
+          title = "Shop Set 4",
+          tp = "boolean",
+          bigInfo = "Just a boolean setting for this thing."
+        },
+      },
+      final = "Go back."
+    },
+    {
+      name = "Sublist 2",
+      info = "Subpage listing 2",
+      bigInfo = "The second listing for a subpage.",
+      settings = {
+        {
+          setting = "shop.sub2.setting1",
+          title = "Shop Set 1",
+          tp = "string",
+          bigInfo = "Just a string setting for this thing."
+        },
+        {
+          setting = "shop.sub2.setting2",
+          title = "Shop Set 2",
+          tp = "number",
+          bigInfo = "Just a number setting for this thing."
+        },
+        {
+          setting = "shop.sub2.setting3",
+          title = "Shop Set 3",
+          tp = "color",
+          bigInfo = "Just a color setting for this thing."
+        },
+        {
+          setting = "shop.sub2.setting4",
+          title = "Shop Set 4",
+          tp = "boolean",
+          bigInfo = "Just a boolean setting for this thing."
+        },
+        {
+          setting = "shop.sub2.password",
+          title = "Password",
+          tp = "password",
+          store = "plain",
+          bigInfo = "Set a password, then confirm it."
+        }
+      },
+      final = "Go back."
+    }
+  },
+  final = "Exit"
+}
+```
+# Shop Example Layout
+```
+{
+  name = "Shop Example",
+  info = "Example shop menu",
+  bigInfo = "This is an example page for the shop.",
+
+  colors = {
+    bg = {
+      main = "black",
+    },
+    fg = {
+      main = "white",
+      title = "yellow",
+      info = "lightGray",
+      listInfo = "gray",
+      listTitle = "white",
+      bigInfo = "lightGray",
+      selector = "yellow",
+      arrowDisabled = "gray",
+      arrowEnabled = "white",
+      input = "yellow",
+      error = "red",
+    }
+  },
+  selections = {
+    {
+      title = "Run shop",
+      info = "Run the shop",
+      bigInfo = "Start up the shop."
+    },
+    {
+      title = "Update",
+      info = "Check for updates",
+      bigInfo = "Select to check for and install any updates."
+    },
+    {
+      title = "Logs",
+      info = "Open logs folder",
+      bigInfo = "Select to open the shell to the /logs/ folder."
+    }
+  },
+  subPages = {
+    {
+      name = "Settings",
+      info = "Edit shop settings",
+      bigInfo = "Edit certain shop settings, like colors, items, and more.",
+
+      settings = {
+        location = ".myShopSettings",
+        {
+          setting = "myShop.owner",
+          title = "Owner",
+          tp = "string",
+          bigInfo = "Who owns this shop?"
+        },
+        {
+          setting = "myShop.name",
+          title = "Name",
+          tp = "string",
+          bigInfo = "What is this shop's name?"
+        },
+        {
+          setting = "myShop.kristAddress",
+          title = "Krist Addr",
+          tp = "string",
+          bigInfo = "What is this shop's krist address?"
+        },
+        {
+          setting = "myShop.kristAddressPassword",
+          title = "Priv key",
+          tp = "password",
+          store = "plain",
+          bigInfo = "What is your krist address' private wallet key?"
+        },
+        {
+          setting = "myShop.backgroundColor",
+          title = "BG color",
+          tp = "color",
+          bigInfo = "Change the main background color for the shop."
+        }
+      },
+      subPages = {
+        {
+          name = "Item 1",
+          info = "Edit item 1",
+          bigInfo = "Edit details for item 1",
+
+          settings = {
+            {
+              setting = "myShop.items.item1.name",
+              title = "Name",
+              tp = "string",
+              bigInfo = "Change the name for this item."
+            },
+            {
+              setting = "myShop.items.item1.price",
+              title = "Price",
+              tp = "number",
+              bigInfo = "Change the cost of this item."
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+```
+
+# Screenshots To be included soon:tm:
 
 [Back to Menu Creation](MenuCreation)
