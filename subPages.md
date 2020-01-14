@@ -4,6 +4,16 @@ You can select it, press enter, then you are brought to a new page.
 
 A sub-page is set up exactly the same as a [normal menu](MenuCreation).
 
+A sub-page, however, requires the following:
+
+* `final`: The name of the very last selection.
+  * This selection just returns you to the previous page.
+  * Suggested:
+    * "Go Back."
+    * "Back."
+    * "Previous."
+    * "Return."
+
 # Example
 ```
 subPages = {
