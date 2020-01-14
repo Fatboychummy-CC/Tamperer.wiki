@@ -10,7 +10,7 @@ Each page requires:
 * `bigInfo`: A longer information, shown when you select the page if the page is a sub-page.
 * Some [colors](colors): Most of the GUI is fully color-able.
 
-And at least one of the following:
+Each page should have at least one of the following:
 
 * [Selections](selections): Things you can select by pressing enter.
 * [Settings](settings): A setting you can change.
