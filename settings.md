@@ -1,9 +1,5 @@
 Settings work in part with CC's `settings` api to store custom user information.  It allows users to input their own information in an easy and comfortable style.
 
-The table `settings` is optional, but can take the following key:
-
-* `location`: specify the location on disk of this page's settings.  Each page can be different, or the same... That's up to you.  Defaults to `.settings`.
-
 Each setting requires the following:
 * `setting`: The data name of the setting.
 * `title`: The display name of the setting.
@@ -13,6 +9,11 @@ Each setting requires the following:
 
 **semi-optional:**
 * `store`: If the type is `"password"`, you must specify the way the password is stored.  More info in Types Accepted.
+
+**optional:**
+* `location`: specify the location on disk of this page's settings.  Each page can be different, or the same... That's up to you.  Defaults to `.settings`.
+  * You don't need `location` in each setting.  It should be at the top level of the `settings` table.
+
 
 ## Types Accepted
 * `"string"`
@@ -81,5 +82,6 @@ settings = {
 # Notes
 * You can press the insert key to toggle input modes when typing an input.
 * `location` is not required, but recommended so the data isn't saved at root level.
+* Settings are best located in sub-pages!  That way you can sort your settings based on the different parts of your program they change.
 
 [Back to Menu Creation](MenuCreation)
