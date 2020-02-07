@@ -30,14 +30,16 @@ Each setting requires the following:
   * Requires two equal entries to be set.
   * The following storage types are available (fieldname `store`):
     * `plain`: Store as plaintext.  Not secure if other people may have access to this computer.
-  * The following storage types are planned:
     * `sha256`: A sha256 hash of the password.
-    * `salt`: Some sort of hash+salt function.
-    * `krist`: Store as a kristwallet hash.
+    * `sha256salt`: Sha256 + random salt hash of a password
+      * The hash is generated like so: `sha256(math.random(1, 100000) .. "," .. password)`
+    * `krist`: Store as kristwallet format.
+      * A kristwallet hash is generated like so: `sha256("KRISTWALLET" .. password) .. "-000"`
   * The following storage types will not be implemented:
     * Any type of encryption.
       * Encryption is not secure storage of passwords.
       * Encryption is too easy to break.
+      * If you ask me to implement encryption I will respond with a quick "No."
   * Displays the way the password is stored to the user, so the user knows how their passwords are being handled.
 
 # Example
