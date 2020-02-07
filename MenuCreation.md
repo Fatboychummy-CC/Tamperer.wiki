@@ -8,15 +8,43 @@ Each page requires:
 * `name`: The name of the page, displayed at the top.
 * `info`: The page information, displayed below the title.
 * `bigInfo`: A longer information, shown when you select the page if the page is a sub-page.
-* Some [colors](colors): Most of the GUI is fully color-able (Only the root-level page needs this).
+  * Not displayed for the root level page, but required anyhow.  Leave as "" to save space or something.
+* [`colors`](colors): Most of the GUI is fully color-able (Only the root-level page needs this).
+  * currently the table must be named `colors`, however both spellings work for the colors themselves
+    * ie: "grey" and "gray" both work.
 * `platform`: The platform the menu is designed for (Only the root-level page needs this).
   * Allows `turtle`, `computer`, and `pocket`.
+* `final`: The display name of the final item (Usually used for "return to home" or etc).
 
 Each page should have at least one of the following:
 
 * [Selections](selections): Things you can select by pressing enter.
 * [Settings](settings): A setting you can change.
 * [Sub-Pages](subPages): A page you can navigate to by selecting it.
+
+### Basic layout
+
+```
+{
+  name = "Page name",
+  info = "Page info",
+  bigInfo = "Long string of text explaining the page",
+  colors = {
+    ...
+  },
+  platform = "computer",
+  selections = {
+    ...
+  },
+  settings = {
+    ...
+  },
+  subPages = {
+    ...
+  },
+  final = "Exit"
+}
+```
 
 ## Table Layout
 
