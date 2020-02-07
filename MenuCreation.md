@@ -8,7 +8,9 @@ Each page requires:
 * `name`: The name of the page, displayed at the top.
 * `info`: The page information, displayed below the title.
 * `bigInfo`: A longer information, shown when you select the page if the page is a sub-page.
-* Some [colors](colors): Most of the GUI is fully color-able.
+* Some [colors](colors): Most of the GUI is fully color-able (Only the root-level page needs this).
+* `platform`: The platform the menu is designed for (Only the root-level page needs this).
+  * Allows `turtle`, `computer`, and `pocket`.
 
 Each page should have at least one of the following:
 
