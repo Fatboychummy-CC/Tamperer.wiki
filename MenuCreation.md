@@ -49,3 +49,6 @@ Each page should have at least one of the following:
 ## Table Layout
 
 See [Examples](examples) for ideas on how the completed table with everything included should look.
+
+## Notes
+* Certain keys, like `name`, or `info` have a maximum length that differs depending on what platform you are using Tamperer on.
