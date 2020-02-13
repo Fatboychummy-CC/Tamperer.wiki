@@ -4,7 +4,7 @@ First you need to require the `[display.lua](https://github.com/fatboychummy/Tam
 
 You can do this via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
 
-`Require`:
+`require`:
 ```
 local tamperer = require("path.to.file")
 
