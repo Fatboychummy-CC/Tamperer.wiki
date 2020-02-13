@@ -4,18 +4,20 @@ First you need to require the `[display.lua](https://github.com/fatboychummy/Tam
 
 You can do this via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
 
+Tamperer returns a single function (not within a table, just the function itself), so once you have loaded it, simply calling `tamperer(table:menu)` will work.
+
 `require`:
 ```
 local tamperer = require("path.to.file")
 
-tamperer(tableMenu)
+tamperer(table:menu)
 ```
 
 `os.loadAPI`:
 ```
 os.loadAPI("tamperer") -- Assuming you named the file `tamperer`
 
-tamperer(tableMenu)
+tamperer(table:menu)
 ```
 
 ## The Basics
