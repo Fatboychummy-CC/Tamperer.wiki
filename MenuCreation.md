@@ -1,5 +1,23 @@
 # How to Create a Menu
 
+First you need to require the `[display.lua](https://github.com/fatboychummy/Tamperer/blob/master/display.lua)` file.
+
+You can do this via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
+
+`Require`:
+```
+local tamperer = require("path.to.file")
+
+tamperer(tableMenu)
+```
+
+`os.loadAPI`:
+```
+os.loadAPI("tamperer") -- Assuming you named the file `tamperer`
+
+tamperer(tableMenu)
+```
+
 ## The Basics
 
 Tamperer expects a table filled with certain values to be passed to it.  This can be done either via manually typing it in your program, or creating a separate "config" file which you can load and then pass to Tamperer.
