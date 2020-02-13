@@ -8,6 +8,8 @@ When you select a selection and press the enter/return key, Tamperer will return
 
 For example, if there are three selections and you press enter on the second, Tamperer will return `2`.
 
+![Selection stuff](https://github.com/fatboychummy/Tamperer/blob/master/img/selections.png)
+
 # Example
 
 ```
