@@ -42,6 +42,8 @@ Each page should have at least one of the following:
 * [Settings](settings): A setting you can change.
 * [Sub-Pages](subPages): A page you can navigate to by selecting it.
 
+![Name and Info](https://github.com/fatboychummy/Tamperer/blob/master/img/pagenameinfo.png)
+
 ### Basic layout
 
 ```
