@@ -1,6 +1,6 @@
 # How to Create a Menu
 
-First you need to require the `[display.lua](https://github.com/fatboychummy/Tamperer/blob/master/display.lua)` file.
+First you need to require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) file.
 
 You can do this via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
 
