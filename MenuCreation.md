@@ -36,13 +36,13 @@ Each page requires:
   * Allows `turtle`, `computer`, and `pocket`.
 * `final`: The display name of the final item (Usually used for "return to home" or etc).
 
+![Name and Info](https://github.com/fatboychummy/Tamperer/blob/master/img/pagenameinfo.png)
+
 Each page should have at least one of the following:
 
 * [Selections](selections): Things you can select by pressing enter.
 * [Settings](settings): A setting you can change.
 * [Sub-Pages](subPages): A page you can navigate to by selecting it.
-
-![Name and Info](https://github.com/fatboychummy/Tamperer/blob/master/img/pagenameinfo.png)
 
 ### Basic layout
 
