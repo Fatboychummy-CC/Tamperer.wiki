@@ -1,6 +1,6 @@
 # How to Create a Menu
 
-First you need to download, then require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/fatboychummy/Tamperer/blob/master/minified.lua) file.
+First you need to download, then require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/fatboychummy/Tamperer/blob/master/minified.lua)) file.
 
 You can run one of the following commands in the shell to download the unminified or minified version:
 
