@@ -1,6 +1,6 @@
 # Topics
 
-* [Creating a Menu](MenuCreation) - How to create a menu
+* [Creating a Menu - Start here!](MenuCreation) - How to create a menu
 
 * [Examples](Examples) - Examples of different configs to make different menus
 
