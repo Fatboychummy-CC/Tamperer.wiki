@@ -41,6 +41,8 @@ colors = {
 }
 ```
 
+![Colors Example](https://github.com/fatboychummy/Tamperer/blob/master/img/colors1.png)
+
 # Pre-created Palettes for your laziness
 
 To be continued...
