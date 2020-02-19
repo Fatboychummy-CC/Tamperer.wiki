@@ -27,6 +27,8 @@ selections = {
 }
 ```
 
+![Selections Example](https://github.com/fatboychummy/Tamperer/blob/master/img/selectionsExample.png)
+
 # Notes:
 
 * Selections will not work properly on sub-pages, avoid using them there unless you manually handle sub-pages.
