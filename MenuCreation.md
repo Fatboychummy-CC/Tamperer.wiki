@@ -1,6 +1,18 @@
 # How to Create a Menu
 
-First you need to require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) file.
+First you need to require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/fatboychummy/Tamperer/blob/master/minified.lua) file.
+
+You can run one of the following commands in the shell to download the unminified or minified version:
+
+### Unminified:
+```
+wget https://raw.githubusercontent.com/fatboychummy/Tamperer/master/display.lua
+```
+
+### Minified:
+```
+wget https://raw.githubusercontent.com/fatboychummy/Tamperer/master/minified.lua display.lua
+```
 
 You can do this via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
 
