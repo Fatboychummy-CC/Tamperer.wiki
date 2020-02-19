@@ -1,7 +1,7 @@
 ## `Page: name is of wrong type. (expected string, got x)`
-The page's name is missing (or you somehow put something stupid in instead of a name).
 
 ### cause:
+The page's name is missing (or you somehow put something stupid in instead of a name).
 
 ### fix:
 ```
@@ -96,4 +96,4 @@ You are missing some color parameters.
 ### fix:
 Check the [colors](Colors) page for information.
 
-##
+# More coming soon...
