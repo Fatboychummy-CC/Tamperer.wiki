@@ -1,6 +1,6 @@
 # How to Create a Menu
 
-First you need to require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/fatboychummy/Tamperer/blob/master/minified.lua) file.
+First you need to download, then require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/fatboychummy/Tamperer/blob/master/minified.lua) file.
 
 You can run one of the following commands in the shell to download the unminified or minified version:
 
@@ -14,7 +14,7 @@ wget https://raw.githubusercontent.com/fatboychummy/Tamperer/master/display.lua
 wget https://raw.githubusercontent.com/fatboychummy/Tamperer/master/minified.lua display.lua
 ```
 
-You can do this via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
+You can then require the files via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
 
 Tamperer returns a single function (not within a table, just the function itself), so once you have loaded it, simply calling `tamperer(table:menu)` will work.
 
