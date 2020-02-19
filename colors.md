@@ -41,6 +41,10 @@ colors = {
 }
 ```
 
+# Pre-created Palettes for your laziness
+
+To be continued...
+
 # Notes
 * While you must spell the table key as `colors`, you don't have to spell the colors themselves like that.  Both `"grey"` and `"gray"` will work.
 
