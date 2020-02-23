@@ -140,7 +140,7 @@ Create a setting, note: this setting is what is saved, which you can later retri
 bruh I'm not saying it again.
 
 ### fix:
-tp is the type of setting this is, available options currently are `"string"`, `"number"`, `"color"`, and `"boolean"`.
+tp is the type of setting this is, available options currently are `"string"`, `"number"`, `"color"`, `"boolean"`, and `"password"`.
 
 # Non-crashing errors:
 
@@ -156,5 +156,6 @@ Available types are:
 - `"number"`
 - `"color"`
 - `"boolean"`
+- `"password"`
 
 # More coming soon...
