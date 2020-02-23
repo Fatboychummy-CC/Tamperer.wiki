@@ -82,6 +82,8 @@ settings = {
 }
 ```
 
+![Settings Example](https://github.com/fatboychummy/Tamperer/blob/master/img/SettingsExample.png)
+
 # Notes
 * You can press the insert key to toggle input modes when typing an input.
 * `location` is not required, but recommended so the data isn't saved at root level.
