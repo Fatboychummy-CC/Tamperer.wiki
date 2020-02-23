@@ -96,4 +96,65 @@ You are missing some color parameters.
 ### fix:
 Check the [colors](Colors) page for information.
 
+## `Menu is designed for a different platform (<platform>)`
+
+### cause:
+Either this menu is not designed for the platform you are running it on, or you entered the wrong name of platform.
+
+### fix:
+If the platform is `turtle`, make sure you run it on a turtle.
+
+If the platform is `computer`, make sure you run it on a computer
+
+If the platform is `pocket`, make sure you run it on a pocket computer.
+
+If the platform set is not one listed above, then the author of the menu made a mistake.
+
+## `Page <page_name>, setting <index>: title is of wrong type. (expected string, got x)`
+
+### cause:
+The setting at index `index` has a title which is of the wrong type (or missing).
+
+### fix:
+Create a string title.
+
+## `Page <page_name>, setting <index>: bigInfo is of wrong type. (expected string, got nil)`
+
+### cause:
+The setting at index `index` has a bigInfo which is of wrong type (or missing).
+
+### fix:
+Create a string bigInfo.
+
+## `Page <page_name>, setting <index>: setting is of wrong type. (expected string, got nil)`
+
+### cause:
+Do I have to repeat myself this many times?
+
+### fix:
+Create a setting, note: this setting is what is saved, which you can later retrieve via `settings.get(setting)`
+
+## `Page <page_name>, setting <index>: setting is of wrong type. (expected string, got nil)`
+
+### cause:
+bruh I'm not saying it again.
+
+### fix:
+tp is the type of setting this is, available options currently are `"string"`, `"number"`, `"color"`, and `"boolean"`.
+
+# Non-crashing errors:
+
+
+## `Unsupported type`
+
+### cause:
+You've set a setting's `tp` to a bad value.
+
+### fix:
+Available types are:
+- `"string"`
+- `"number"`
+- `"color"`
+- `"boolean"`
+
 # More coming soon...
