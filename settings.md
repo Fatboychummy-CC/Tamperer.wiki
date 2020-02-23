@@ -2,6 +2,7 @@ Settings work in part with CC's `settings` api to store custom user information.
 
 Each setting requires the following:
 * `setting`: The data name of the setting.
+  * This is what the setting is saved as, which you can later load via `settings.get(settingName)`
 * `title`: The display name of the setting.
 * `tp`: The type of the setting.
   * Types must be written in strings, so `"number"` is a valid type, `number` is not.
