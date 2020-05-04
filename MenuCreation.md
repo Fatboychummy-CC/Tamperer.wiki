@@ -1,17 +1,17 @@
 # How to Create a Menu
 
-First you need to download, then require the [`display.lua`](https://github.com/fatboychummy/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/fatboychummy/Tamperer/blob/master/minified.lua)) file.
+First you need to download, then require the [`display.lua`](https://github.com/Fatboychummy-CC/Tamperer/blob/master/display.lua) (or alternatively, the [`minified.lua`](https://github.com/Fatboychummy-CC/Tamperer/blob/master/minified.lua)) file.
 
 You can run one of the following commands in the shell to download the unminified or minified version:
 
 ### Unminified:
 ```
-wget https://raw.githubusercontent.com/fatboychummy/Tamperer/master/display.lua
+wget https://raw.githubusercontent.com/Fatboychummy-CC/Tamperer/master/display.lua
 ```
 
 ### Minified:
 ```
-wget https://raw.githubusercontent.com/fatboychummy/Tamperer/master/minified.lua display.lua
+wget https://raw.githubusercontent.com/Fatboychummy-CC/Tamperer/master/minified.lua display.lua
 ```
 
 You can then require the files via the `require` function or the `os.loadAPI` function.  It is recommended to use `require`.
@@ -48,7 +48,7 @@ Each page requires:
   * Allows `turtle`, `computer`, and `pocket`.
 * `final`: The display name of the final item (Usually used for "return to home" or etc).
 
-![Name and Info](https://github.com/fatboychummy/Tamperer/blob/master/img/pagenameinfo.png)
+![Name and Info](https://github.com/Fatboychummy-CC/Tamperer/blob/master/img/pagenameinfo.png)
 
 Each page should have at least one of the following:
 
