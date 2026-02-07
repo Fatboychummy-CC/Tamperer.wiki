@@ -62,7 +62,7 @@ menu:draw()
 menu:select() -> nil
 ```
 Selects the currently highlighted option. This method is called automatically
-when the running via [`menu:run()`](#menu-run) when the user presses the enter
+when the running via [`menu:run()`](#menurun) when the user presses the enter
 or spacebar key, but you can call it manually if you want to programmatically
 select an option.
 
