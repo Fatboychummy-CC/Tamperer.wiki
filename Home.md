@@ -1,0 +1,1 @@
+This better be the homepage of the wiki
