@@ -8,17 +8,17 @@ methods and objects, please refer to the other pages in the wiki.
 
 ## Methods
 
-### `tamperer.new(options: TampererOptionsOverrides) -> TampererMenu`
+### `tamperer.new(...)`
 Creates a new menu instance with the given options.
 
-#### Arguments:
-- `options`: [TampererOptionsOverrides](#TampererOptionsOverrides) - A table of
+**Arguments**
+1. `options`: [TampererOptionsOverrides](#TampererOptionsOverrides) - A table of
   options to override the default menu settings.
 
-#### Returns:
-- [Menu](#Menu) - A new menu instance.
+**Returns:**
+1. [Menu](#Menu) - A new menu instance.
 
-#### Example:
+#### Example
 ```lua
 local tamperer = require("tamperer")
 local menu = tamperer.new {
@@ -35,7 +35,7 @@ Draws the menu on the screen. This method is called automatically when you run
 the menu, but you can call it manually if you need to redraw the menu after
 making changes to it.
 
-#### Example:
+#### Example
 ```lua
 local tamperer = require("tamperer")
 local menu = tamperer.new {
@@ -55,7 +55,7 @@ when the running via [`menu:run()`](#menu-run) when the user presses the enter
 or spacebar key, but you can call it manually if you want to programmatically
 select an option.
 
-#### Example:
+#### Example
 ```lua
 local tamperer = require("tamperer")
 local menu = tamperer.new {
@@ -78,7 +78,7 @@ Runs the menu, allowing the user to interact with it. This method will block
 until the user exits the menu (by selecting an "exit"-type option, but you must
 implement this!) or the program is terminated.
 
-#### Example:
+#### Example
 ```lua
 local tamperer = require("tamperer")
 local menu = tamperer.new {
@@ -94,22 +94,22 @@ local menu = tamperer.new {
 menu:run()
 ```
 
-### `menu:add_number(i_label: string, display_label: string|TampererStringGetter, description: string|TampererStringGetter, default: number, min: number?, max: number?) -> TampererSelection.Number`
+### `menu:add_number(...)`
 Adds a number selection to the menu.
 
-#### Arguments:
-- `i_label`: A unique internal label for the selection, used for referencing it
+**Arguments**
+1. `i_label`: A unique internal label for the selection, used for referencing it
   programmatically.
-- `display_label`: The label displayed to the user, or a function that returns it
+2. `display_label`: The label displayed to the user, or a function that returns it
   based on the current state of the selection object.
-- `description`: The description shown when the selection is highlighted, or a
+3. `description`: The description shown when the selection is highlighted, or a
   function that returns it based on the current state of the selection object.
-- `default`: The default value for the number selection.
-- `min`: (Optional) The minimum value for the number selection.
-- `max`: (Optional) The maximum value for the number selection.
+4. `default`: The default value for the number selection.
+5. `min`: (Optional) The minimum value for the number selection.
+6. `max`: (Optional) The maximum value for the number selection.
 
-#### Returns:
-- [TampererSelection.Number](#TampererSelectionNumber) - The newly added number
+**Returns**
+1. [TampererSelection.Number](#TampererSelectionNumber) - The newly added number
   selection.
 
 
