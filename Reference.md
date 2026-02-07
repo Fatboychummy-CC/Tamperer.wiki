@@ -646,8 +646,8 @@ description.
 
 **Properties**
 - `i_label` (string) - The unique internal label for the selection, used for referencing it programmatically.
-- `display_label` (string|[`TampererStringGetter`](#TampererStringGetter)) - The label displayed to the user, or a function that returns it based on the current state of the selection object.
-- `description` (string|[`TampererStringGetter`](#TampererStringGetter)) - The description shown when the selection is highlighted, or a function that returns it based on the current state of the selection object.
+- `display_label` (string|[TampererStringGetter](#TampererStringGetter)) - The label displayed to the user, or a function that returns it based on the current state of the selection object.
+- `description` (string|[TampererStringGetter](#TampererStringGetter)) - The description shown when the selection is highlighted, or a function that returns it based on the current state of the selection object.
 - `type` (string) - The type of the selection (e.g., "number", "string", "boolean", etc.).
 - `value` (any) - The value of the selection, which depends on the type.
 - `display_value` (string) - A string representation of the selection's value, used for display purposes. This is set automatically during the draw cycle.
@@ -767,6 +767,14 @@ Sub-object of [`TampererSelection`](#TampererSelection).
 This object is a selection that prompts the user for a password and calls a callback function if the entered password is correct.
 
 Sub-object of [`TampererSelection`](#TampererSelection).
+
+### Unmodified `TampererSelection` subtypes
+
+#### `TampererSelection.Boolean`
+#### `TampererSelection.File`
+#### `TampererSelection.Color`
+#### `TampererSelection.Exit`
+#### `TampererSelection.Submenu`
 
 **Properties**
 - `value` ([TampererSelection.Password.Hashed](#TampererSelectionPasswordHashed)) - The hashed password object containing the hash and salt that will be used to verify the entered password.
