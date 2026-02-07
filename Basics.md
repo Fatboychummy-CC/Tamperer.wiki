@@ -130,7 +130,7 @@ local settings_menu = tamperer.new {
 -- used to reference the setting later on.
 settings_menu:add_number("settings_speed", "Speed", "The speed of the snake", snake_speed, 1, 10)
 settings_menu:add_boolean("settings_walls", "Walls", "Whether the snake dies when it hits the walls", snake_walls)
-settings_menu:add_list("settings_difficulty", "Difficulty", "The difficulty level of the game", snake_difficulty, {"Easy", "Medium", "Hard"})
+settings_menu:add_list("settings_difficulty", "Difficulty", "The difficulty level of the game", {"Easy", "Medium", "Hard"}, snake_difficulty)
 settings_menu:add_exit("settings_back", "Back", "Return to the main menu")
 
 -- Now we add the settings submenu to the main menu as a submenu.
