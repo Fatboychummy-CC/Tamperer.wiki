@@ -269,7 +269,7 @@ menu:add_callback("play", "Play", "Start the game", function(self, selection)
 end)
 ```
 
-### `add_submenu(...)`
+### `menu:add_submenu(...)`
 ```lua
 menu:add_submenu(i_label: string, display_label: string|TampererStringGetter, description: string|TampererStringGetter, submenu: Tamperer) -> TampererSelection.Submenu
 ```
