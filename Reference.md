@@ -15,8 +15,9 @@ tamperer.new(options: TampererOptionsOverrides) -> Tamperer
 Creates a new menu instance with the given options.
 
 **Arguments**
-1. `options`: [TampererOptionsOverrides](#TampererOptionsOverrides) - A table of
-  options to override the default menu settings.
+1. `options`: [TampererOptionsOverrides](#TampererOptions) - A table of
+  options to override the default menu settings. Note that the overrides means
+  not all fields are required (only `title` is required).
 
 **Returns:**
 1. [Tamperer](#Tamperer) - A new tamperer menu instance.
