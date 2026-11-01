@@ -272,10 +272,11 @@ end)
 
 ### `menu:add_submenu(...)`
 ```lua
-menu:add_submenu(i_label: string, display_label: string|TampererStringGetter, description: string|TampererStringGetter, submenu: Tamperer) -> TampererSelection.Submenu
+menu:add_submenu(i_label: string, display_label: string|TampererStringGetter, description: string|TampererStringGetter, submenu: Tamperer, precallback: fun(self: Tamperer, selection: TampererSelection.Submenu)?) -> TampererSelection.Submenu
 ```
 Adds a submenu selection to the menu. Selecting this option will open the provided
-submenu (calls the submenu's [`run`](#menu-run) method).
+submenu (calls the submenu's [`run`](#menu-run) method). You can optionally supply a
+callback that will run before the menu is selected.
 
 **Arguments**
 1. `i_label`: A unique internal label for the selection, used for referencing it
@@ -286,6 +287,8 @@ submenu (calls the submenu's [`run`](#menu-run) method).
   function that returns it based on the current state of the selection object.
 4. `submenu`: A [Tamperer](#Tamperer) instance representing the submenu to open when
   the selection is selected.
+5. `precallback`: A callback to call before running the menu. Can be used to 
+  populate the menu before it is used.
 
 **Returns**
 1. [TampererSelection.Submenu](#TampererSelectionSubmenu) - The newly added submenu selection.
@@ -532,6 +535,12 @@ menu:set_on_change(function(self, selection)
   print("Selection " .. selection.i_label .. " changed to " .. tostring(selection.value))
 end)
 ```
+
+### `menu:clear()`
+```lua
+menu:clear() -> nil
+```
+Removes all selections from the menu.
 
 ### `menu:remove(...)`
 ```lua
